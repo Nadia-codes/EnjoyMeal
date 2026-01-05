@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enjoy Breakfast At BAUe</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        padding: 20px;
+    }
+
+    .container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap; /* small screens e stack hobe */
+    }
+
+    .food-image {
+        max-width: 45%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .food-box {
+        background-color: #fff;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 45%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .food-item {
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed #ddd;
+    }
+
+    .food-item:last-child {
+        border-bottom: none;
+    }
+
+    .food-name {
+        font-weight: bold;
+        color: #333;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .food-details {
+        font-size: 14px;
+        color: #555;
+        margin-left: 5px;
+    }
+
+    @media screen and (max-width: 800px) {
+        .food-image, .food-box {
+            max-width: 100%; /* mobile e vertical stack */
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="cha.jpg" alt="Banner" class="food-image"><img src="patisapta.jpg" alt="Banner" class="food-image">
+
+    <div class="food-box">
+        <div class="food-item">
+            <div class="food-name">Brown Sugar Tea (Gurer / Ghurer Cha – 1 cup)</div>
+            <div class="food-details">Calories: ~80–120 kcal | Fat: ~3–5g | Alternative: Tea without sugar,Tea with stevia / very little gur</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Handmade Patisapta (1 piece)</div>
+            <div class="food-details">Calories: ~180–220 kcal | Fat: ~8–12g | Alternative: Stuffing with less coconut & gur,Mini patisapta</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Burger & French Fry Combo (1 combo)</div>
+            <div class="food-details">Calories: ~500–650kcal | Fat: ~125–35g | Alternative: Baked potato or salad instead of friesGrilled chicken burger (no mayo)</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Steamed Momo</div>
+            <div class="food-details">Calories: ~200–250 kcal | Fat: ~6–8 g | Alternative: Already healthy</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Fried Momo</div>
+            <div class="food-details">Calories: ~300–350 kcal | Fat: 12–18 g | Alternative: Veg or chicken filling (less oil)</div>
+        </div>
+</div>
+<button onclick="document.location='file:///C:/Users/Lenovo/Desktop/final.website/enjoybaufood.html'">Back to Page</button>
+</body>
+</html>

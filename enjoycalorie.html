@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Calculator</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+   background-image:url('enjoycoffee.jpg');
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0f4900;
+  padding: 10px 20px;
+}
+
+.navbar .logo {
+  color: #ecf0f1;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+}
+
+.navbar nav ul li {
+  margin-left: 20px;
+}
+
+.navbar nav ul li a {
+  text-decoration: none;
+  color: #ecf0f1;
+  font-size: 16px;
+}
+
+.navbar nav ul li a:hover {
+  color: #f0e331;
+}
+
+/* PAGE */
+.page {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.box {
+  background: #ffffff;
+  width: 350px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.12);
+}
+
+.box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.radio-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+button {
+  width: 100%;
+  margin-top: 15px;
+  background: #1abc9c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a085;
+}
+
+p {
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  padding: 3px;
+  background-color: rgb(3, 5, 39);
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">Enjoy_Your_Meal</div>
+    <nav>
+        <ul>
+            <li><a href="websitehome.html">Home</a></li>
+            <li><a href="enjoyurmeal.html">Your Information</a></li>
+            <li><a href="enjoyjava.html">BMI</a></li>
+            <li><a href="enjoycalorie.html">Calorie</a></li>
+            <li><a href="enjoybaufood.html">BAU'S Food</a></li>
+            <li><a href="enjoycontact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="page">
+<div class="box">
+    <h2><b>Calorie Calculator</b></h2>
+
+    <label for="weight">Weight (kg):</label>
+    <input type="number" id="weight">
+
+    <label for="height">Height (cm):</label>
+    <input type="number" id="height">
+
+    <label for="age">Age (years):</label>
+    <input type="number" id="age">
+
+    <label>Gender:</label>
+    <div class="radio-group">
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+    </div>
+
+    <label for="activity">Activity Level:</label>
+    <select id="activity">
+        <option value="1.2">Sedentary</option>
+        <option value="1.375">Lightly active</option>
+        <option value="1.55">Moderately active</option>
+        <option value="1.725">Very active</option>
+        <option value="1.9">Extra active</option>
+    </select>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <div class="result" id="result"></div>
+</div>
+</div>
+
+<script>
+function calculate() {
+    let weight = parseFloat(document.getElementById('weight').value);
+    let height = parseFloat(document.getElementById('height').value);
+    let age = parseInt(document.getElementById('age').value);
+    let gender = document.querySelector('input[name="gender"]:checked');
+    let activity = parseFloat(document.getElementById('activity').value);
+
+    if (!weight || !height || !age || !gender) {
+        alert("Please fill all fields!");
+        return;
+    }
+
+    let heightM = height / 100;
+    let bmi = weight / (heightM * heightM);
+
+    let bmr;
+    if (gender.value === "male") {
+        bmr = 10 * weight + 6.25 * height - 5 * age + 5;
+    } else {
+        bmr = 10 * weight + 6.25 * height - 5 * age - 161;
+    }
+
+    let calories = bmr * activity;
+
+    document.getElementById('result').innerHTML = `
+        <h3>Results:</h3>
+        <p><b>BMI:</b> ${bmi.toFixed(2)}</p>
+        <p><b>Daily Calorie Requirement:</b> ${calories.toFixed(0)} kcal/day</p>
+    `;
+}
+
+</script>
+<footer>
+<p><b>Enjoy Your Meal  </b></p><br>
+<p><i>Healthy Food & Nutrition Tracker</i> </p>
+
+<p><ul>Quick Links  </ul></p>
+<p><a href="websitehome.html">Home</a>
+| <a href="enjoyjava.html">BMI</a>
+| <a href="enjoycalorie.html">Calorie</a> |<a href="enjoybaufood.html">BAU'S Food</a> | <a href="enjoycontact.html">Contact Us</a></p>
+
+Contact  
+Dhaka, Bangladesh  
+enjoyurmeal2025@gmail.com  
+
+© 2025 Enjoy Your Meal. All Rights Reserved.  
+This website is developed as an academic project.
+
+   <p><img src="FOOD.jpg" alt="banner" width="150px"></p> 
+</footer>
+</body>
+</html>
+
+

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Health Information Form</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f2f6ff;
+            background-color: beige;
+            background-image:url('enjoyback.jpg');
+        }
+
+        .form-box {
+            width: 50%;
+            margin: 40px auto;
+            padding: 20px 30px;
+            background: beige;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 14px 0;
+        }
+
+        .radio-group input {
+            width: auto;
+            margin-right: 5px;
+        }
+
+        .buttons input {
+            width: 48%;
+            padding: 10px;
+            font-weight: bold;
+        }
+    </style>
+
+    <link rel="stylesheet" href="enjoyurmeal.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Enjoy_Your_Meal</div>
+        <nav>
+            <ul>
+                <li><a href="websitehome.html">Home</a></li>
+                <li><a href="enjoyurmeal.html">Your Information</a></li>
+                <li><a href="enjoyjava.html">BMI</a></li>
+                <li><a href="enjoycalorie.html">Calorie</a></li>
+                <li><a href="enjoybaufood.html">BAU'S Food</a></li>
+                <li><a href="enjoycontact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <div class="form-box">
+        <h2>Health Information Form</h2>
+
+        <form action="https://formspree.io/f/xblnzklb" method="POST">
+
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="Pno">Contact Number:</label>
+            <input type="tel" id="Pno" name="Pno" placeholder="01XXXXXXXXX" required>
+
+            <label for="bday">Birth Date:</label>
+            <input type="date" id="bday" name="bday">
+
+            <label for="age">Your Age:</label>
+            <input type="number" id="age" name="age">
+
+            <label>Gender:</label>
+            <div class="radio-group">
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label><br>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label><br>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </div>
+
+            <label>Do you Smoke?</label>
+            <div class="radio-group">
+                <input type="radio" id="yes" name="smoke" value="Yes">
+                <label for="yes">Yes</label><br>
+
+                <input type="radio" id="no" name="smoke" value="No">
+                <label for="no">No</label><br>
+
+                <input type="radio" id="not" name="smoke" value="Not Frequently">
+                <label for="not">Not Frequently</label>
+            </div>
+
+            <br>
+
+            <label>What is your Blood Pressure?</label>
+            <div class="radio-group">
+                <input type="radio" id="high" name="BP" value="High">
+                <label for="high">High</label><br>
+
+                <input type="radio" id="medium" name="BP" value="Medium">
+                <label for="medium">Medium</label><br>
+
+                <input type="radio" id="low" name="BP" value="Low">
+                <label for="low">Low</label>
+            </div>
+
+            <br>
+
+            <label>Do you have Asthma?</label>
+            <div class="radio-group">
+                <input type="radio" id="asYes" name="asthma" value="Yes">
+                <label for="asYes">Yes</label><br>
+
+                <input type="radio" id="asNo" name="asthma" value="No">
+                <label for="asNo">No</label>
+            </div>
+
+            <br>
+
+            <label>Do you have Diabetes?</label>
+            <div class="radio-group">
+                <input type="radio" id="diYes" name="diabetes" value="Yes">
+                <label for="diYes">Yes</label><br>
+
+                <input type="radio" id="diNo" name="diabetes" value="No">
+                <label for="diNo">No</label>
+            </div>
+
+            <br>
+
+            <label>Do you have any other Disease?</label>
+            <div class="radio-group">
+                <input type="radio" id="disYes" name="disease" value="Yes">
+                <label for="disYes">Yes</label><br>
+
+                <input type="radio" id="disNo" name="disease" value="No">
+                <label for="disNo">No</label>
+            </div>
+
+            <br>
+
+            <label for="Details">If yes, write about the disease:</label>
+            <textarea id="Details" name="Details" rows="5" placeholder="Write down the description here..."></textarea>
+
+
+            <div class="buttons">
+                <input type="reset" value="RESET">
+                <input type="submit" value="SUBMIT">
+            </div>
+
+
+        </form>
+    </div>
+<footer>
+<p><b>Enjoy Your Meal  </b></p><br>
+<p><i>Healthy Food & Nutrition Tracker</i> </p>
+
+<p><ul>Quick Links  </ul></p>
+<p><a href="websitehome.html">Home</a>
+| <a href="enjoyjava.html">BMI</a>
+| <a href="enjoycalorie.html">Calorie</a> |<a href="enjoybaufood.html">BAU'S Food</a> | <a href="enjoycontact.html">Contact Us</a></p>
+
+Contact  
+Dhaka, Bangladesh  
+enjoyurmeal2025@gmail.com  
+
+© 2025 Enjoy Your Meal. All Rights Reserved.  
+This website is developed as an academic project.
+
+   <p><img src="FOOD.jpg" alt="banner" width="150px"></p> 
+</footer>
+</body>
+
+</html>

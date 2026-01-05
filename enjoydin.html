@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enjoy Lunch At BAU</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+        padding: 20px;
+    }
+
+    .container {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap; /* small screens e stack hobe */
+    }
+
+    .food-image {
+        max-width: 45%;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .food-box {
+        background-color: #fff;
+        border: 2px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 45%;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .food-item {
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+        border-bottom: 1px dashed #ddd;
+    }
+
+    .food-item:last-child {
+        border-bottom: none;
+    }
+
+    .food-name {
+        font-weight: bold;
+        color: #333;
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .food-details {
+        font-size: 14px;
+        color: #555;
+        margin-left: 5px;
+    }
+
+    @media screen and (max-width: 800px) {
+        .food-image, .food-box {
+            max-width: 100%; /* mobile e vertical stack */
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="roast polao.jpg" alt="Banner" class="food-image">
+
+    <div class="food-box">
+        <div class="food-item">
+            <div class="food-name">Rice</div>
+            <div class="food-details">Calories: ~200 kcal | Fat: ~0.3 g | Alternative: Brown rice, quinoa (more fiber, low GI)</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Brown Ricei</div>
+            <div class="food-details">Calories: ~215 kcal | Fat: ~1.8g | Alternative: Already healthy; we can swap white rice with brown rice</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Jeera Rice</div>
+            <div class="food-details">Calories: ~210-220 kcal | Fat: ~2-3 g | Alternative: Steam rice with roasted cumin without oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Plain Rice</div>
+            <div class="food-details">Calories: ~200 kcal | Fat: ~0.3 g | Alternative: Brown rice, cauliflower rice</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Sabji</div>
+            <div class="food-details">Calories: ~80–120 kcal | Fat: ~4–7 g | Alternative: Steam / stir-fry with minimal oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Mix Sabji</div>
+            <div class="food-details">Calories: ~100–150 kcal | Fat: ~5–8 g | Alternative: Steam or sauté vegetables with minimal oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Aloo Bhaaji</div>
+            <div class="food-details">Calories: ~150–200 kcal | Fat: ~7–10 g | Alternative: Boiled / baked potato with spices</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Corolla Bhaaji</div>
+            <div class="food-details">Calories: ~70–100 kcal | Fat: ~5 g | Alternative: Steam or lightly sauté cauliflower</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Gourd Fry (Bottle Gourd / Lauki Fry)</div>
+            <div class="food-details">Calories: ~90-120 kcal | Fat: ~8 g | Alternative: Steam gourd with spices, avoid deep frying</div>
+        <div class="food-item">
+            <div class="food-name">Daal</div>
+            <div class="food-details">Calories: ~130 kcal | Fat: ~2-3 g | Alternative: Use less oil or ghee</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Maskolai Daal</div>
+            <div class="food-details">Calories: ~140–160 kcal | Fat: ~4–6 g | Alternative:Steam dal or cook with minimal oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Mugh Daal</div>
+            <div class="food-details">Calories: ~120kcal | Fat: ~2 g | Alternative: Already healthy; skip added ghee/oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Daal Saabji</div>
+            <div class="food-details">Calories: ~150–180kcal | Fat: ~5–7 g | Alternative: Use steamed vegetables and minimal oil</div>
+        <div class="food-item">
+            <div class="food-name">Chicken Curry</div>
+            <div class="food-details">Calories: ~250–300 kcal | Fat: ~15–20 g | Alternative:Steam/grill chicken, then add spices instead of deep frying</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Beef Curry</div>
+            <div class="food-details">Calories: ~300–350 kcal | Fat: ~20–25 g | Alternative:Lean beef cut, cook with less oil</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Kalavuna(Beef)</div>
+            <div class="food-details">Calories: ~300–350 kcal | Fat: ~22–28g | Alternative: Lean beef curry (less oil),Boiled or pressure-cooked beef</div>
+        </div>
+<div class="food-item">
+            <div class="food-name">Chepa Sutki</div>
+            <div class="food-details">Calories: ~200–230kcal | Fat: ~10–12 g | Alternative:Boil or steam instead of frying</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Biriany (1 plate, meat + rice)</div>
+            <div class="food-details">Calories: ~450–550 kcal | Fat: ~18–25g | Alternative:Use brown rice, less oil, lean meat</div>
+        </div>
+    </div>
+
+<div class="food-item">
+            <div class="food-name">Fish Curry</div>
+            <div class="food-details">Calories: ~200–250 kcal | Fat: ~10–15 g | Alternative:Grill or steam fish with spices</div>
+        </div>
+        <div class="food-item">
+            <div class="food-name">Murighonto</div>
+            <div class="food-details">Calories: ~300–350 kcal | Fat: ~20–25g | Alternative: Fish curry without head (less oil),Steamed or boiled fish with spices</div>
+        </div>
+    </div>
+
+
+    </div>
+    </div>
+</div>
+<button onclick="document.location='file:///C:/Users/Lenovo/Desktop/final.website/enjoybaufood.html'">Back to Page</button>
+</body>
+</html>
